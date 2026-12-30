@@ -1,0 +1,29 @@
+{
+  "name": "ycminmax-web-cli",
+  "version": "3.0.4",
+  "type": "module",
+  "description": "Zero-dependency CLI and stdio MCP server for operating the YCMinMax foreign-trade web app from AI agents and terminals",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kyledooo/ycminmax-web-cli.git"
+  },
+  "keywords": [
+    "cli",
+    "mcp",
+    "agent-skill",
+    "ycminmax",
+    "crm",
+    "foreign-trade"
+  ],
+  "bin": {
+    "yc": "./bin/yc.mjs",
+    "yc-mcp": "./bin/yc-mcp.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/cli.test.mjs"
+  }
+}
