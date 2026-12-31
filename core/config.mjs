@@ -3,7 +3,7 @@ import fsp from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 
-export const DEFAULT_CLIENT_VERSION = '3.0.4';
+export const DEFAULT_CLIENT_VERSION = '3.0.5';
 export const DEFAULT_LAN_TIMEOUT_MS = 1200;
 export const DEFAULT_TIMEOUT_MS = 20000;
 
